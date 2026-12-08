@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 DISCORD_TOKEN      = os.getenv("DISCORD_TOKEN", "MTU3NTkzOTE2ODk0NzY3NTI4OA.GciGvr.U55CjzM4iYIFTXAdXa7bHiAOiyZCfXry29JkGg")
-GEMINI_API_KEY     = os.getenv("GEMINI_API_KEY", "")
+GEMINI_API_KEY     = os.getenv("GEMINI_API_KEY", "AQ.Ab8RN6L2wyvvrM4uLWKnk0dnp0kShAA1ymqXtMkFwOsegB3tGQ")
 TRIAL_QUESTIONS    = int(os.getenv("TRIAL_QUESTIONS", "10"))
 SESSION_TIMEOUT    = int(os.getenv("SESSION_TIMEOUT_MINUTES", "30"))
 
